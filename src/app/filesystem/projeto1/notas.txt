@@ -1,0 +1,2 @@
+Workspace 2 é um segundo sistema de arquivos virtual.
+Seus arquivos também são somente-leitura.

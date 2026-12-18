@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+
+* { box-sizing: border-box; }
+html, body { margin: 0; min-width: 320px; height: 100%; background: #0b0f14; }
+button, input { font: inherit; }
+
+.code-editor .hljs-keyword, .code-editor .hljs-selector-tag, .code-editor .hljs-title, .code-editor .hljs-built_in { color: #c792ea; }
+.code-editor .hljs-string, .code-editor .hljs-attr, .code-editor .hljs-template-tag { color: #a8d17a; }
+.code-editor .hljs-number, .code-editor .hljs-literal, .code-editor .hljs-variable { color: #f6c177; }
+.code-editor .hljs-comment, .code-editor .hljs-quote { color: #64748b; font-style: italic; }
+.code-editor .hljs-title.function_, .code-editor .hljs-title.class_ { color: #82cfff; }
+.code-editor .hljs-meta, .code-editor .hljs-symbol { color: #f78c6c; }
+.breadcrumb-actions { display: flex; gap: 6px; margin-left: 16px; }
+.breadcrumb-actions button { border: 1px solid #2b3a4c; border-radius: 4px; padding: 4px 9px; color: #a9c9e8; background: #121b27; cursor: pointer; font-size: 11px; }
+.breadcrumb-actions button:hover, .breadcrumb-actions button:focus-visible { border-color: #5599d0; color: #e5f2ff; outline: none; }
